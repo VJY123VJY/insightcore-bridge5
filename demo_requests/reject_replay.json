@@ -1,0 +1,10 @@
+{
+  "protocol": "2.5",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpbnNpZ2h0LXNlbmRlciIsImF1ZCI6Imluc2lnaHRicmlkZ2UiLCJleHAiOjE3NjY0ODEyNDAuMDgzMDE0LCJpYXQiOjE3NjY0Nzc2NDAuMDgzMDE0fQ.M9luq6Ckz4w0HAwLOPizTc4b10YKHBXcS3rO3UdfgYA",
+  "nonce": "unique-nonce-123",
+  "id": "replay-packet",
+  "timestamp": 1766497440.0830147,
+  "data": {
+    "replay": true
+  }
+}

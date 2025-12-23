@@ -1,0 +1,10 @@
+{
+  "protocol": "2.5",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpbnNpZ2h0LXNlbmRlciIsImF1ZCI6Imluc2lnaHRicmlkZ2UiLCJleHAiOjE3NjY0NzQwMjYuOTc5OTg5LCJpYXQiOjE3NjY0NzA0MjYuOTc5OTg5fQ.WzazEAPrpF6qZB3Id51JGN2MOFeRvqgKEKL2SOF7bv4",
+  "nonce": "expired-nonce",
+  "id": "expired-packet",
+  "timestamp": 1766497426.9799898,
+  "data": {
+    "expired": true
+  }
+}

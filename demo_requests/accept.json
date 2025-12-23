@@ -1,0 +1,10 @@
+{
+  "protocol": "2.5",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpbnNpZ2h0LXNlbmRlciIsImF1ZCI6Imluc2lnaHRicmlkZ2UiLCJleHAiOjE3NjY0ODEyMDMuNzgyNzY5LCJpYXQiOjE3NjY0Nzc2MDMuNzgyNzY5fQ.wZRcTWMfIx1a7sObLf9Lvhr27VN3C8fe4ElvQDMPBSc",
+  "nonce": "unique-nonce-123",
+  "id": "test-packet-1",
+  "timestamp": 1766497403.7857587,
+  "data": {
+    "key": "value"
+  }
+}
